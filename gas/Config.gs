@@ -1,0 +1,1 @@
+var ATLAS_CONFIG = {};

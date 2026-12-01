@@ -1,0 +1,6 @@
+__pycache__/
+data/drive-metadata.json
+images/
+/tests/studio/
+/tests/desktop.png
+/tests/mobile.png

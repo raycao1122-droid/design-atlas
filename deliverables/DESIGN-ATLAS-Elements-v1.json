@@ -1,0 +1,969 @@
+{
+  "schema": 1,
+  "compositions": [
+    {
+      "id": "C01",
+      "kind": "compositions",
+      "title": "中轴主车",
+      "category": "画面构图",
+      "method": "车头或座舱居中，标题与主体共用主轴，上下用净区承接。",
+      "previewKey": "center"
+    },
+    {
+      "id": "C02",
+      "kind": "compositions",
+      "title": "左重右空",
+      "category": "画面构图",
+      "method": "主体落左侧，右侧预留独立标题列，保护车身外缘。",
+      "previewKey": "right"
+    },
+    {
+      "id": "C03",
+      "kind": "compositions",
+      "title": "右重左空",
+      "category": "画面构图",
+      "method": "主体落右侧，标题进入左上或左中，沿原图竖线对齐。",
+      "previewKey": "left"
+    },
+    {
+      "id": "C04",
+      "kind": "compositions",
+      "title": "上图下字",
+      "category": "画面构图",
+      "method": "保持图片完整，下面另设文字面。适合画内缺少净区的素材。",
+      "previewKey": "bottom"
+    },
+    {
+      "id": "C05",
+      "kind": "compositions",
+      "title": "上字下图",
+      "category": "画面构图",
+      "method": "主标题先读，主体在下半，自然切换到画面重点。",
+      "previewKey": "top"
+    },
+    {
+      "id": "C06",
+      "kind": "compositions",
+      "title": "横幅嵌竖幅",
+      "category": "画面构图",
+      "method": "等比将横图完整放进 9:16，使用上下空间，保留车身全长。",
+      "previewKey": "contain"
+    },
+    {
+      "id": "C07",
+      "kind": "compositions",
+      "title": "主体与细节双窗",
+      "category": "画面构图",
+      "method": "固定整车为主窗，细节小窗只使用原始素材。",
+      "previewKey": "two"
+    },
+    {
+      "id": "C08",
+      "kind": "compositions",
+      "title": "斜切细节拼接",
+      "category": "画面构图",
+      "method": "上方细节与前景整车借一条斜切线衔接，图像边界保留可追溯性。",
+      "previewKey": "diagonal"
+    },
+    {
+      "id": "C09",
+      "kind": "compositions",
+      "title": "单角负空间",
+      "category": "画面构图",
+      "method": "占据较空的一角，文字块与图片只形成一个对角方向。",
+      "previewKey": "corner"
+    },
+    {
+      "id": "C10",
+      "kind": "compositions",
+      "title": "框中框",
+      "category": "画面构图",
+      "method": "沿原图窗框、展墙或屏幕建立第二个矩形构图。",
+      "previewKey": "frame"
+    },
+    {
+      "id": "C11",
+      "kind": "compositions",
+      "title": "动线留空",
+      "category": "画面构图",
+      "method": "沿车辆或视线的前进方向预留空间，让标题带动后续阅读。",
+      "previewKey": "motion"
+    },
+    {
+      "id": "C12",
+      "kind": "compositions",
+      "title": "样本序列",
+      "category": "画面构图",
+      "method": "保持相近景别、对齐同一基线，用两至三张素材展示变化。",
+      "previewKey": "sequence"
+    }
+  ],
+  "spaces": [
+    {
+      "id": "R01",
+      "kind": "spaces",
+      "title": "平面悬浮",
+      "category": "图文空间",
+      "method": "标题独立叠在净区，与原图轮廓保持一字高间距。",
+      "previewKey": "flat"
+    },
+    {
+      "id": "R02",
+      "kind": "spaces",
+      "title": "主体前遮字后",
+      "category": "图文空间",
+      "method": "恢复原图主体像素，前景仅遮挡可牺牲的装饰字。",
+      "previewKey": "behind"
+    },
+    {
+      "id": "R03",
+      "kind": "spaces",
+      "title": "场景透视",
+      "category": "图文空间",
+      "method": "只对文字层做透视，边沿沿展墙或显示屏原有方向。",
+      "previewKey": "perspective"
+    },
+    {
+      "id": "R04",
+      "kind": "spaces",
+      "title": "前字后景",
+      "category": "图文空间",
+      "method": "短标题在最前层，需要局部薄底衬托，避开原图识别区。",
+      "previewKey": "front"
+    },
+    {
+      "id": "R05",
+      "kind": "spaces",
+      "title": "图文分面",
+      "category": "图文空间",
+      "method": "文字设在图像以外的新面，明确边距和高度。",
+      "previewKey": "separate"
+    },
+    {
+      "id": "R06",
+      "kind": "spaces",
+      "title": "实景边缘对齐",
+      "category": "图文空间",
+      "method": "依据真实地平线、展墙、轮廓或内饰水平边建立字基线。",
+      "previewKey": "aligned"
+    },
+    {
+      "id": "R07",
+      "kind": "spaces",
+      "title": "细线牵引",
+      "category": "图文空间",
+      "method": "短注释通过引线定位在画面结构旁，末端不跨车标与车牌。",
+      "previewKey": "leaders"
+    },
+    {
+      "id": "R08",
+      "kind": "spaces",
+      "title": "相切留白",
+      "category": "图文空间",
+      "method": "标题边沿和图片轮廓接近但保持间隔，视觉上延续同一条线。",
+      "previewKey": "tangent"
+    },
+    {
+      "id": "R09",
+      "kind": "spaces",
+      "title": "前后双层",
+      "category": "图文空间",
+      "method": "主要信息保持完整，少量背景大字负责前后层次。",
+      "previewKey": "twoplane"
+    },
+    {
+      "id": "R10",
+      "kind": "spaces",
+      "title": "屏内小眉题",
+      "category": "图文空间",
+      "method": "主标题水平，只有短眉题贴合真实展屏方向。",
+      "previewKey": "screen"
+    }
+  ],
+  "textures": [
+    {
+      "id": "X01",
+      "kind": "textures",
+      "title": "真实纪实",
+      "category": "视觉质感",
+      "method": "保留源图本身的光影和质地，附加字层保持清洁。",
+      "previewKey": "clean"
+    },
+    {
+      "id": "X02",
+      "kind": "textures",
+      "title": "哑光纸面",
+      "category": "视觉质感",
+      "method": "把淡颗粒感限制在新增文字底或外边带。",
+      "previewKey": "matte"
+    },
+    {
+      "id": "X03",
+      "kind": "textures",
+      "title": "细胶片颗粒",
+      "category": "视觉质感",
+      "method": "仅在新增版面图形使用轻微颗粒，保留车身纹理。",
+      "previewKey": "grain"
+    },
+    {
+      "id": "X04",
+      "kind": "textures",
+      "title": "印刷网点",
+      "category": "视觉质感",
+      "method": "少量半调点只在辅助色块，核对缩略不产生摩尔纹。",
+      "previewKey": "dots"
+    },
+    {
+      "id": "X05",
+      "kind": "textures",
+      "title": "暖纸留白",
+      "category": "视觉质感",
+      "method": "浅暖色边带拟纸，保持原图白平衡。",
+      "previewKey": "paper"
+    },
+    {
+      "id": "X06",
+      "kind": "textures",
+      "title": "炭黑哑面",
+      "category": "视觉质感",
+      "method": "低亮度中性底衬托白字，渐变限制在新底块。",
+      "previewKey": "charcoal"
+    },
+    {
+      "id": "X07",
+      "kind": "textures",
+      "title": "拉丝金属注释",
+      "category": "视觉质感",
+      "method": "给边缘标注加克制冷灰细线，不改变车身材质。",
+      "previewKey": "metal"
+    },
+    {
+      "id": "X08",
+      "kind": "textures",
+      "title": "描图纸",
+      "category": "视觉质感",
+      "method": "新增浅灰半透明标注框，下面保留原图可见。",
+      "previewKey": "trace"
+    },
+    {
+      "id": "X09",
+      "kind": "textures",
+      "title": "玻璃感弱反射",
+      "category": "视觉质感",
+      "method": "图形层使用微透亮边，保持原始玻璃与反射内容。",
+      "previewKey": "glass"
+    },
+    {
+      "id": "X10",
+      "kind": "textures",
+      "title": "硬切胶印",
+      "category": "视觉质感",
+      "method": "边带用纯色色板与轻微错位，只保留一个醒目颜色。",
+      "previewKey": "print"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "P01",
+      "kind": "palettes",
+      "title": "杂志编辑配色",
+      "category": "时尚",
+      "colors": [
+        "#F2EEE5",
+        "#171914",
+        "#B74030"
+      ],
+      "method": "以 #F2EEE5 为基调，#171914 用于明暗对照，#B74030 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P02",
+      "kind": "palettes",
+      "title": "瑞士国际主义配色",
+      "category": "国际平面",
+      "colors": [
+        "#EAE9E4",
+        "#101010",
+        "#E33223"
+      ],
+      "method": "以 #EAE9E4 为基调，#101010 用于明暗对照，#E33223 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P03",
+      "kind": "palettes",
+      "title": "装饰艺术配色",
+      "category": "国际平面",
+      "colors": [
+        "#10272B",
+        "#C5AA70",
+        "#EEE7D7"
+      ],
+      "method": "以 #10272B 为基调，#C5AA70 用于明暗对照，#EEE7D7 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P04",
+      "kind": "palettes",
+      "title": "构成主义配色",
+      "category": "国际平面",
+      "colors": [
+        "#D84529",
+        "#EAE1C9",
+        "#252624"
+      ],
+      "method": "以 #D84529 为基调，#EAE1C9 用于明暗对照，#252624 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P05",
+      "kind": "palettes",
+      "title": "包豪斯几何配色",
+      "category": "国际平面",
+      "colors": [
+        "#E7D080",
+        "#E75A45",
+        "#253B68"
+      ],
+      "method": "以 #E7D080 为基调，#E75A45 用于明暗对照，#253B68 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P06",
+      "kind": "palettes",
+      "title": "新艺术植物线配色",
+      "category": "艺术",
+      "colors": [
+        "#E4D8A8",
+        "#486138",
+        "#963F2D"
+      ],
+      "method": "以 #E4D8A8 为基调，#486138 用于明暗对照，#963F2D 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P07",
+      "kind": "palettes",
+      "title": "日本木刻色面配色",
+      "category": "艺术",
+      "colors": [
+        "#D7C6A4",
+        "#26455A",
+        "#AA472C"
+      ],
+      "method": "以 #D7C6A4 为基调，#26455A 用于明暗对照，#AA472C 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P08",
+      "kind": "palettes",
+      "title": "极简技术手稿配色",
+      "category": "建筑",
+      "colors": [
+        "#DDE2DD",
+        "#272F31",
+        "#5B7064"
+      ],
+      "method": "以 #DDE2DD 为基调，#272F31 用于明暗对照，#5B7064 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P09",
+      "kind": "palettes",
+      "title": "建筑制图配色",
+      "category": "建筑",
+      "colors": [
+        "#E3E2DC",
+        "#1C3742",
+        "#9D7955"
+      ],
+      "method": "以 #E3E2DC 为基调，#1C3742 用于明暗对照，#9D7955 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P10",
+      "kind": "palettes",
+      "title": "粗野主义印刷配色",
+      "category": "建筑",
+      "colors": [
+        "#DBDDCF",
+        "#1B1D1A",
+        "#CCFB49"
+      ],
+      "method": "以 #DBDDCF 为基调，#1B1D1A 用于明暗对照，#CCFB49 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P11",
+      "kind": "palettes",
+      "title": "空间展签配色",
+      "category": "艺术",
+      "colors": [
+        "#F0EFEA",
+        "#373631",
+        "#80796E"
+      ],
+      "method": "以 #F0EFEA 为基调，#373631 用于明暗对照，#80796E 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P12",
+      "kind": "palettes",
+      "title": "歌剧单色海报配色",
+      "category": "电影舞台",
+      "colors": [
+        "#B61D31",
+        "#1F171D",
+        "#E9E3D9"
+      ],
+      "method": "以 #B61D31 为基调，#1F171D 用于明暗对照，#E9E3D9 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P13",
+      "kind": "palettes",
+      "title": "默片字幕框配色",
+      "category": "电影舞台",
+      "colors": [
+        "#1E1B17",
+        "#E8E0CD",
+        "#836B56"
+      ],
+      "method": "以 #1E1B17 为基调，#E8E0CD 用于明暗对照，#836B56 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P14",
+      "kind": "palettes",
+      "title": "悬疑电影负空间配色",
+      "category": "电影舞台",
+      "colors": [
+        "#111822",
+        "#5B707C",
+        "#D5DBD7"
+      ],
+      "method": "以 #111822 为基调，#5B707C 用于明暗对照，#D5DBD7 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P15",
+      "kind": "palettes",
+      "title": "纪实电影字幕配色",
+      "category": "电影舞台",
+      "colors": [
+        "#1C2824",
+        "#E8E4D9",
+        "#A88E66"
+      ],
+      "method": "以 #1C2824 为基调，#E8E4D9 用于明暗对照，#A88E66 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P16",
+      "kind": "palettes",
+      "title": "时装高反差衬线配色",
+      "category": "时尚",
+      "colors": [
+        "#F0E8DF",
+        "#151719",
+        "#8C5A59"
+      ],
+      "method": "以 #F0E8DF 为基调，#151719 用于明暗对照，#8C5A59 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P17",
+      "kind": "palettes",
+      "title": "时装目录串联配色",
+      "category": "时尚",
+      "colors": [
+        "#D6CABA",
+        "#4D5047",
+        "#EEEADD"
+      ],
+      "method": "以 #D6CABA 为基调，#4D5047 用于明暗对照，#EEEADD 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P18",
+      "kind": "palettes",
+      "title": "街头杂志拼贴配色",
+      "category": "时尚",
+      "colors": [
+        "#2F3241",
+        "#E7D34E",
+        "#EAE6DD"
+      ],
+      "method": "以 #2F3241 为基调，#E7D34E 用于明暗对照，#EAE6DD 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P19",
+      "kind": "palettes",
+      "title": "单色时装轮廓配色",
+      "category": "时尚",
+      "colors": [
+        "#EDEBE8",
+        "#20211E",
+        "#969289"
+      ],
+      "method": "以 #EDEBE8 为基调，#20211E 用于明暗对照，#969289 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P20",
+      "kind": "palettes",
+      "title": "体育赛事窄体配色",
+      "category": "运动",
+      "colors": [
+        "#172815",
+        "#E7FC38",
+        "#F6F2E5"
+      ],
+      "method": "以 #172815 为基调，#E7FC38 用于明暗对照，#F6F2E5 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P21",
+      "kind": "palettes",
+      "title": "运动记分牌配色",
+      "category": "运动",
+      "colors": [
+        "#1B2524",
+        "#E6E8DE",
+        "#EF694C"
+      ],
+      "method": "以 #1B2524 为基调，#E6E8DE 用于明暗对照，#EF694C 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P22",
+      "kind": "palettes",
+      "title": "动态侧翼配色",
+      "category": "运动",
+      "colors": [
+        "#E7E4D4",
+        "#193D53",
+        "#E68743"
+      ],
+      "method": "以 #E7E4D4 为基调，#193D53 用于明暗对照，#E68743 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P23",
+      "kind": "palettes",
+      "title": "复古旅行招贴配色",
+      "category": "国际平面",
+      "colors": [
+        "#EED3A1",
+        "#364D50",
+        "#D2634A"
+      ],
+      "method": "以 #EED3A1 为基调，#364D50 用于明暗对照，#D2634A 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P24",
+      "kind": "palettes",
+      "title": "公共宣传色块配色",
+      "category": "国际平面",
+      "colors": [
+        "#F5DF9A",
+        "#254F52",
+        "#CB563A"
+      ],
+      "method": "以 #F5DF9A 为基调，#254F52 用于明暗对照，#CB563A 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P25",
+      "kind": "palettes",
+      "title": "表现主义木刻配色",
+      "category": "艺术",
+      "colors": [
+        "#121319",
+        "#E1DDD2",
+        "#9E2E25"
+      ],
+      "method": "以 #121319 为基调，#E1DDD2 用于明暗对照，#9E2E25 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P26",
+      "kind": "palettes",
+      "title": "点阵与半调配色",
+      "category": "国际平面",
+      "colors": [
+        "#F0E6D7",
+        "#325058",
+        "#B94137"
+      ],
+      "method": "以 #F0E6D7 为基调，#325058 用于明暗对照，#B94137 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P27",
+      "kind": "palettes",
+      "title": "超现实尺度配色",
+      "category": "艺术",
+      "colors": [
+        "#C7C6A3",
+        "#3A4A52",
+        "#9E5049"
+      ],
+      "method": "以 #C7C6A3 为基调，#3A4A52 用于明暗对照，#9E5049 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P28",
+      "kind": "palettes",
+      "title": "画册网格配色",
+      "category": "艺术",
+      "colors": [
+        "#EAE5D9",
+        "#2B2B29",
+        "#B1A18B"
+      ],
+      "method": "以 #EAE5D9 为基调，#2B2B29 用于明暗对照，#B1A18B 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P29",
+      "kind": "palettes",
+      "title": "真实车展潮流粗体配色",
+      "category": "汽车",
+      "colors": [
+        "#25292A",
+        "#F6F2EE",
+        "#D7F855"
+      ],
+      "method": "以 #25292A 为基调，#F6F2EE 用于明暗对照，#D7F855 作为点色。保留原始照片的色彩。"
+    },
+    {
+      "id": "P30",
+      "kind": "palettes",
+      "title": "斜切细节拼接配色",
+      "category": "汽车",
+      "colors": [
+        "#202F32",
+        "#D4DAD6",
+        "#AB6C46"
+      ],
+      "method": "以 #202F32 为基调，#D4DAD6 用于明暗对照，#AB6C46 作为点色。保留原始照片的色彩。"
+    }
+  ],
+  "cnFonts": [
+    {
+      "id": "CN01",
+      "kind": "cnFonts",
+      "title": "Noto Sans SC",
+      "category": "中文字体",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/notosanssc/OFL.txt",
+      "method": "先校准英文大写高度，型号缩到中文视觉字高约 80%。"
+    },
+    {
+      "id": "CN02",
+      "kind": "cnFonts",
+      "title": "Noto Serif SC",
+      "category": "中文字体",
+      "weights": [
+        500,
+        600,
+        700
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/notoserifsc/OFL.txt",
+      "method": "把英文粗细反差放在大字号，中文避免纤细笔画糊掉。"
+    },
+    {
+      "id": "CN03",
+      "kind": "cnFonts",
+      "title": "LXGW WenKai TC",
+      "category": "中文字体",
+      "weights": [
+        400
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/lxgwwenkaitc/OFL.txt",
+      "method": "中文适合短标题，检查简体项目所用字形与地区用字。"
+    },
+    {
+      "id": "CN04",
+      "kind": "cnFonts",
+      "title": "ZCOOL XiaoWei",
+      "category": "中文字体",
+      "weights": [
+        400
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/zcoolxiaowei/OFL.txt",
+      "method": "中文与英文都需足够字号，并用素净背景托住细横。"
+    },
+    {
+      "id": "CN05",
+      "kind": "cnFonts",
+      "title": "Ma Shan Zheng",
+      "category": "中文字体",
+      "weights": [
+        400
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/mashanzheng/OFL.txt",
+      "method": "英文手写仅作三词内的边注，检查书法字的可读性。"
+    }
+  ],
+  "enFonts": [
+    {
+      "id": "EN01",
+      "kind": "enFonts",
+      "title": "Inter",
+      "category": "英文字体",
+      "weights": [
+        500,
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/inter/OFL.txt",
+      "method": "先校准英文大写高度，型号缩到中文视觉字高约 80%。"
+    },
+    {
+      "id": "EN02",
+      "kind": "enFonts",
+      "title": "Barlow Condensed",
+      "category": "英文字体",
+      "weights": [
+        700
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/barlowcondensed/OFL.txt",
+      "method": "型号可略放大补偿窄体宽度，正文中文保持原字形。"
+    },
+    {
+      "id": "EN03",
+      "kind": "enFonts",
+      "title": "Space Mono",
+      "category": "英文字体",
+      "weights": [
+        400
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/spacemono/OFL.txt",
+      "method": "把等宽字保留给单位和数字，长拉丁语改为常规正文。"
+    },
+    {
+      "id": "EN04",
+      "kind": "enFonts",
+      "title": "Archivo Black",
+      "category": "英文字体",
+      "weights": [
+        400
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/archivoblack/OFL.txt",
+      "method": "只放大一个短型号，长中文句拆成两行。"
+    },
+    {
+      "id": "EN05",
+      "kind": "enFonts",
+      "title": "Manrope",
+      "category": "英文字体",
+      "weights": [
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/manrope/OFL.txt",
+      "method": "英文数字可加少量字距，小字保持中等字重。"
+    },
+    {
+      "id": "EN06",
+      "kind": "enFonts",
+      "title": "DM Sans",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/dmsans/OFL.txt",
+      "method": "将英文缩至中文视觉等高，辅助信息按同一基线收尾。"
+    },
+    {
+      "id": "EN07",
+      "kind": "enFonts",
+      "title": "IBM Plex Mono",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/ibmplexmono/OFL.txt",
+      "method": "英文标签大写用短词，数字与单位留半个字号间距。"
+    },
+    {
+      "id": "EN08",
+      "kind": "enFonts",
+      "title": "Work Sans",
+      "category": "英文字体",
+      "weights": [
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/worksans/OFL.txt",
+      "method": "主标用中文粗体，拉丁小字保留足够行间距。"
+    },
+    {
+      "id": "EN09",
+      "kind": "enFonts",
+      "title": "Playfair Display",
+      "category": "英文字体",
+      "weights": [
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/playfairdisplay/OFL.txt",
+      "method": "把英文粗细反差放在大字号，中文避免纤细笔画糊掉。"
+    },
+    {
+      "id": "EN10",
+      "kind": "enFonts",
+      "title": "Cormorant Garamond",
+      "category": "英文字体",
+      "weights": [
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt",
+      "method": "提高拉丁字号以补偿偏低的 x 字高，边注保持克制。"
+    },
+    {
+      "id": "EN11",
+      "kind": "enFonts",
+      "title": "DM Serif Display",
+      "category": "英文字体",
+      "weights": [
+        400
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/dmserifdisplay/OFL.txt",
+      "method": "让英文只承担一个关键词，段落使用中文宋体。"
+    },
+    {
+      "id": "EN12",
+      "kind": "enFonts",
+      "title": "Libre Baskerville",
+      "category": "英文字体",
+      "weights": [
+        400
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/librebaskerville/OFL.txt",
+      "method": "拉丁在混排中略缩，避免丰满字面抢过中文主题。"
+    },
+    {
+      "id": "EN13",
+      "kind": "enFonts",
+      "title": "Space Grotesk",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/spacegrotesk/OFL.txt",
+      "method": "数字采用几何字形，缩小追平宋体横笔的视觉重量。"
+    },
+    {
+      "id": "EN14",
+      "kind": "enFonts",
+      "title": "Newsreader",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/newsreader/OFL.txt",
+      "method": "同画面混排时并排比较字高和笔画，英文稍加字距。"
+    },
+    {
+      "id": "EN15",
+      "kind": "enFonts",
+      "title": "Cinzel",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/cinzel/OFL.txt",
+      "method": "英文只用短型号，避免细衬线叠在复杂背景上。"
+    },
+    {
+      "id": "EN16",
+      "kind": "enFonts",
+      "title": "Crimson Pro",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/crimsonpro/OFL.txt",
+      "method": "中文适合短标题，检查简体项目所用字形与地区用字。"
+    },
+    {
+      "id": "EN17",
+      "kind": "enFonts",
+      "title": "Lora",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/lora/OFL.txt",
+      "method": "让英文大小写保持自然，中文句保留书写节奏。"
+    },
+    {
+      "id": "EN18",
+      "kind": "enFonts",
+      "title": "PT Serif",
+      "category": "英文字体",
+      "weights": [
+        400
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/ptserif/OFL.txt",
+      "method": "详情使用常规字重，封面英文仅提供地点或车型。"
+    },
+    {
+      "id": "EN19",
+      "kind": "enFonts",
+      "title": "Bodoni Moda",
+      "category": "英文字体",
+      "weights": [
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/bodonimoda/OFL.txt",
+      "method": "中文与英文都需足够字号，并用素净背景托住细横。"
+    },
+    {
+      "id": "EN20",
+      "kind": "enFonts",
+      "title": "Spectral",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/spectral/OFL.txt",
+      "method": "英文副题选择中等粗细，压低字号层级。"
+    },
+    {
+      "id": "EN21",
+      "kind": "enFonts",
+      "title": "Barlow",
+      "category": "英文字体",
+      "weights": [
+        500
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/barlow/OFL.txt",
+      "method": "宋字占标题，英文仅做系列标签。"
+    },
+    {
+      "id": "EN22",
+      "kind": "enFonts",
+      "title": "Oswald",
+      "category": "英文字体",
+      "weights": [
+        500,
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/oswald/OFL.txt",
+      "method": "把窄英文字排入独立边栏，中文保持宽度。"
+    },
+    {
+      "id": "EN23",
+      "kind": "enFonts",
+      "title": "Caveat",
+      "category": "英文字体",
+      "weights": [
+        700
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/caveat/OFL.txt",
+      "method": "英文手写仅作三词内的边注，检查书法字的可读性。"
+    },
+    {
+      "id": "EN24",
+      "kind": "enFonts",
+      "title": "Figtree",
+      "category": "英文字体",
+      "weights": [
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/figtree/OFL.txt",
+      "method": "型号和观点共用基线，拉丁标点与中文全角标点分开检查。"
+    },
+    {
+      "id": "EN25",
+      "kind": "enFonts",
+      "title": "Alegreya",
+      "category": "英文字体",
+      "weights": [
+        600
+      ],
+      "license": "https://github.com/google/fonts/blob/main/ofl/alegreya/OFL.txt",
+      "method": "将曲线更丰富的英文用于短词，给长中文段落留明显行距。"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "timeZone": "Asia/Shanghai",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "oauthScopes": ["https://www.googleapis.com/auth/drive"],
+  "webapp": {"executeAs": "USER_DEPLOYING", "access": "MYSELF"}
+}

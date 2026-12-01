@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DESIGN ATLAS — 视觉设计图谱</title>
+<style>/* ATLAS CSS */</style>
+</head><body>
+<header class="top"><a class="mark" href="#cases" aria-label="DESIGN ATLAS 首页">D<span>.</span></a><nav id="nav" aria-label="主导航">
+<a href="#cases" data-module="library">Library</a><a href="#lab" data-module="lab">Lab</a><a href="#studio" data-module="studio">Studio</a>
+</nav><span class="edition" id="edition">PRIVATE WORKSPACE</span></header>
+<main>
+  <section class="hero" aria-labelledby="pageTitle">
+    <div><p class="eyebrow">VISUAL REFERENCE LIBRARY</p><h1 id="pageTitle">Design<br><em>Atlas<span>.</span></em></h1></div>
+    <div class="hero-aside"><div id="heroVisual"></div><div class="hero-caption">视觉设计图谱<span id="dataStatus"> 本地资料</span></div></div>
+  </section>
+  <section class="collection" aria-labelledby="sectionTitle">
+    <nav id="subnav" aria-label="资源类别">
+<a href="#cases" data-view="cases">案例</a><a href="#styles" data-view="styles">风格</a><a href="#layouts" data-view="layouts">版式</a><a href="#fonts" data-view="fonts">字体搭配</a><a href="#favorites" data-view="favorites">收藏 <span id="favCount"></span></a>
+</nav>
+    <div class="section-head"><div><p id="sectionEnglish" class="eyebrow"></p><h2 id="sectionTitle"></h2></div><p id="count" aria-live="polite"></p></div>
+    <div id="toolbar" class="toolbar"><div id="filters" class="filters" aria-label="按分类筛选"></div><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="query" placeholder="搜索标题、作者、手法" aria-label="搜索"></label></div>
+    <div id="content"></div><button type="button" id="more" class="more" hidden>加载更多</button>
+  </section>
+</main>
+<footer><span>DESIGN ATLAS</span><a href="#cases">回到案例 ↑</a></footer>
+<dialog id="detail"><div id="detailInner"></div><form method="dialog"><button class="close" aria-label="关闭详情">×</button></form></dialog>
+<dialog id="picker"><div id="pickerInner"></div><form method="dialog"><button class="close" aria-label="关闭元素选择">×</button></form></dialog>
+<script type="application/json" id="atlasData">/* ATLAS DATA */</script>
+<script type="application/json" id="atlasElements">/* ATLAS ELEMENTS */</script>
+<script type="application/json" id="atlasMeta">/* ATLAS META */</script>
+<script>/* ATLAS RULES */</script>
+<script>/* ATLAS JS */</script>
+<script>/* ATLAS STUDIO */</script>
+</body></html>

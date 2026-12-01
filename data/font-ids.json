@@ -1,0 +1,36 @@
+{
+  "cnFonts": {
+    "Noto Sans SC": "CN01",
+    "Noto Serif SC": "CN02",
+    "LXGW WenKai TC": "CN03",
+    "ZCOOL XiaoWei": "CN04",
+    "Ma Shan Zheng": "CN05"
+  },
+  "enFonts": {
+    "Inter": "EN01",
+    "Barlow Condensed": "EN02",
+    "Space Mono": "EN03",
+    "Archivo Black": "EN04",
+    "Manrope": "EN05",
+    "DM Sans": "EN06",
+    "IBM Plex Mono": "EN07",
+    "Work Sans": "EN08",
+    "Playfair Display": "EN09",
+    "Cormorant Garamond": "EN10",
+    "DM Serif Display": "EN11",
+    "Libre Baskerville": "EN12",
+    "Space Grotesk": "EN13",
+    "Newsreader": "EN14",
+    "Cinzel": "EN15",
+    "Crimson Pro": "EN16",
+    "Lora": "EN17",
+    "PT Serif": "EN18",
+    "Bodoni Moda": "EN19",
+    "Spectral": "EN20",
+    "Barlow": "EN21",
+    "Oswald": "EN22",
+    "Caveat": "EN23",
+    "Figtree": "EN24",
+    "Alegreya": "EN25"
+  }
+}

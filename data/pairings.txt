@@ -1,0 +1,30 @@
+Noto Sans SC|Inter|600|500|中性纪实|先校准英文大写高度，型号缩到中文视觉字高约 80%。
+Noto Sans SC|Barlow Condensed|800|700|运动窄体|型号可略放大补偿窄体宽度，正文中文保持原字形。
+Noto Sans SC|Space Mono|600|400|仪表与数字|把等宽字保留给单位和数字，长拉丁语改为常规正文。
+Noto Sans SC|Archivo Black|800|400|强抓眼封面|只放大一个短型号，长中文句拆成两行。
+Noto Sans SC|Manrope|500|600|现代科技|英文数字可加少量字距，小字保持中等字重。
+Noto Sans SC|DM Sans|400|500|都市生活|将英文缩至中文视觉等高，辅助信息按同一基线收尾。
+Noto Sans SC|IBM Plex Mono|600|500|技术注释|英文标签大写用短词，数字与单位留半个字号间距。
+Noto Sans SC|Work Sans|700|600|画册说明|主标用中文粗体，拉丁小字保留足够行间距。
+Noto Serif SC|Playfair Display|600|600|时装画册|把英文粗细反差放在大字号，中文避免纤细笔画糊掉。
+Noto Serif SC|Cormorant Garamond|700|600|艺术展签|提高拉丁字号以补偿偏低的 x 字高，边注保持克制。
+Noto Serif SC|DM Serif Display|600|400|强对比编辑|让英文只承担一个关键词，段落使用中文宋体。
+Noto Serif SC|Libre Baskerville|500|400|叙事纪录|拉丁在混排中略缩，避免丰满字面抢过中文主题。
+Noto Serif SC|Inter|600|500|刊物正文与型号|英文型号缩小一档，留给中文衬线主导节奏。
+Noto Serif SC|Space Grotesk|600|500|古典与科技|数字采用几何字形，缩小追平宋体横笔的视觉重量。
+Noto Serif SC|Newsreader|600|500|纪实专题|同画面混排时并排比较字高和笔画，英文稍加字距。
+Noto Serif SC|Cinzel|700|500|古典长轴|英文只用短型号，避免细衬线叠在复杂背景上。
+LXGW WenKai TC|Crimson Pro|400|500|手记与艺术日常|中文适合短标题，检查简体项目所用字形与地区用字。
+LXGW WenKai TC|Lora|400|500|人文观察|让英文大小写保持自然，中文句保留书写节奏。
+LXGW WenKai TC|PT Serif|400|400|旅行随笔|详情使用常规字重，封面英文仅提供地点或车型。
+LXGW WenKai TC|IBM Plex Mono|400|500|设计笔记与设备标签|楷体只负责手写感，坐标和参数采用等宽对齐。
+ZCOOL XiaoWei|Bodoni Moda|400|600|强调精致笔触|中文与英文都需足够字号，并用素净背景托住细横。
+ZCOOL XiaoWei|Spectral|400|500|叙述性电影图版|英文副题选择中等粗细，压低字号层级。
+ZCOOL XiaoWei|Barlow|400|500|复古图新读|宋字占标题，英文仅做系列标签。
+ZCOOL XiaoWei|Oswald|400|500|纵向画幅对比|把窄英文字排入独立边栏，中文保持宽度。
+Ma Shan Zheng|Caveat|400|700|短句手迹|英文手写仅作三词内的边注，检查书法字的可读性。
+Ma Shan Zheng|Barlow Condensed|400|700|传统手写与赛事|让赛程数字走边栏，书写字只表达核心动词。
+Ma Shan Zheng|Inter|400|600|主观体验与车型|用中性型号校准车型信息，主句控制在一至两行。
+Noto Sans SC|Oswald|800|600|强竖向标识|拉丁标题比方形中文偏窄，可适度加字距。
+Noto Sans SC|Figtree|600|600|产品目录|型号和观点共用基线，拉丁标点与中文全角标点分开检查。
+Noto Serif SC|Alegreya|600|600|故事标题|将曲线更丰富的英文用于短词，给长中文段落留明显行距。
