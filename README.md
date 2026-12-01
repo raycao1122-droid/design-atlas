@@ -4,7 +4,7 @@ Library 收录视觉风格、版式、字体和案例。Lab 支持输入自己�
 
 ## 本地使用
 
-打开 `index.html`，或运行 `python3 -m http.server 8000 --bind 127.0.0.1`。下载[案例研究图档](https://drive.google.com/file/d/1RdISQnCzNJI3p7mBO9NOUPABG43ItacZ/view)并解压到网页旁边，可离线浏览。字体实验使用 Google Fonts，加载失败时显示系统替代字体。
+打开 `index.html`，或运行 `python3 -m http.server 8000 --bind 127.0.0.1`。运行 `python3 assets/unpack_case_images.py`，即可校验并解压 178 张案例研究图，用于离线浏览。字体实验使用 Google Fonts，加载失败时显示系统替代字体。
 
 ## 私人部署
 
