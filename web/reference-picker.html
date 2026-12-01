@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="浏览 DESIGN ATLAS 视觉案例，复制选中的风格参考到 ChatGPT。">
+<title>DESIGN ATLAS · 风格参考</title>
+<style>
+:root{color-scheme:light;--ink:#172226;--mute:#506068;--paper:#f5f7f6;--line:#d5dfdd;--accent:#145740;--white:#fff;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body{margin:0}
+.shell{width:min(100% - 40px,1120px);margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;min-height:66px;font-size:13px;font-weight:800;letter-spacing:.1em}
+.mark{width:26px;height:26px;display:grid;place-items:center;border-radius:7px;background:var(--accent);color:#fff;font-size:16px;letter-spacing:0}
+.hero{padding:clamp(28px,6vw,68px) 0 24px}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.05;letter-spacing:-.05em;margin:0 0 12px}
+.hero p{color:var(--mute);margin:0;line-height:1.65;font-size:16px}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) minmax(128px,1fr);gap:10px;max-width:584px;margin-bottom:14px}
+input,select,button{font:inherit}
+input,select{width:100%;min-width:0;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);padding:12px}
+select{appearance:none;padding-right:30px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='7' viewBox='0 0 11 7'%3E%3Cpath fill='none' stroke='%23172226' stroke-width='1.5' d='M1 1l4.5 4.5L10 1'/%3E%3C/svg%3E") no-repeat right 12px center}
+#count{margin:0 0 14px;color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.card{min-width:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff}
+.art{display:grid;place-items:center;aspect-ratio:1.65;padding:10px;background:var(--tone,#e2e8e5);overflow:hidden}
+.art img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+.info{display:flex;flex-direction:column;flex:1;padding:16px;gap:8px}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:650;color:var(--mute)}
+.dots{display:flex;gap:4px}.dots i{width:10px;height:10px;border-radius:50%;border:1px solid #0002}
+h2{font-size:22px;line-height:1.25;margin:0}
+.desc{margin:0 0 3px;font-size:15px;line-height:1.55;color:var(--mute)}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:6px}
+.copy,.fallback button{border:1px solid transparent;border-radius:8px;background:var(--accent);color:#fff;min-height:44px;padding:8px 13px;cursor:pointer;font-weight:700;font-size:14px}
+.copy:hover,.fallback button:hover{background:#0d4431}
+.actions a{color:var(--accent);font-size:14px;text-underline-offset:3px}
+[hidden]{display:none!important}
+.fallback{border:1px solid var(--line);padding:14px;margin-top:4px;border-radius:8px;background:var(--paper)}
+.fallback label{display:block;font-size:14px;margin-bottom:8px}
+.fallback textarea{width:100%;min-height:132px;padding:8px;resize:vertical;font:inherit;background:white;border:1px solid var(--line);border-radius:6px;color:var(--ink);margin-bottom:6px}
+.toast{position:fixed;z-index:2;inset:auto 16px max(16px,env(safe-area-inset-bottom)) auto;max-width:calc(100% - 32px);padding:10px 15px;border-radius:8px;background:#172226;color:#fff;font-size:15px;pointer-events:none}
+footer{padding:26px 0 34px;color:var(--mute);font-size:14px}
+:focus-visible{outline:3px solid #2d816c;outline-offset:3px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:530px){.shell{width:calc(100% - 32px)}.grid{grid-template-columns:minmax(0,1fr);gap:13px}.brand{min-height:54px}.hero{padding-top:28px}.art{aspect-ratio:1.85}.info{padding:13px 14px}.tools{grid-template-columns:minmax(0,1fr) minmax(110px,34%)}}
+</style>
+</head>
+<body>
+<header><div class="shell brand"><span aria-hidden="true" class="mark">A</span>DESIGN ATLAS</div></header>
+<main class="shell" id="studio">
+<section class="hero"><h1>选个风格</h1><p>看案例，选中喜欢的风格，复制到 ChatGPT。照片和文案直接发在聊天里。</p></section>
+<div class="tools"><input id="search" type="search" placeholder="搜风格或场景" aria-label="搜风格或场景"><select id="category" aria-label="按类别筛选"><option value="">全部类别</option></select></div>
+<p id="count" role="status"></p>
+<div class="grid" id="cards"></div>
+<noscript>风格卡片需要浏览器启用 JavaScript。</noscript>
+</main>
+<footer class="shell">案例用于拆解构图和排版，点击「查看原作」可访问原始来源。</footer>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="application/json" id="atlas-data">/* ATLAS PUBLIC STYLES */</script>
+<script>
+"use strict";
+const styles=JSON.parse(document.getElementById('atlas-data').textContent);
+const preferred=['S29','S08','S01','S30','S27','S18'];
+const rank=s=>preferred.includes(s.id)?preferred.indexOf(s.id):preferred.length+Number(s.id.slice(1));
+styles.sort((a,b)=>rank(a)-rank(b));
+const byId=id=>document.getElementById(id);
+function el(tag,value,cls) {
+  const item=document.createElement(tag);
+  if(value) item.textContent=value;
+  if(cls) item.className=cls;
+  return item;
+}
+for(const category of [...new Set(styles.map(s=>s.category))]){
+  const option=el('option',category);
+  option.value=category;
+  byId('category').append(option);
+}
+let toastTimer;
+function notify(message){
+  const box=byId('toast');
+  clearTimeout(toastTimer);
+  box.hidden=false;
+  box.textContent=message;
+  toastTimer=setTimeout(()=>{box.hidden=true;box.textContent='';},2800);
+}
+function handoff(s){
+  return [
+    '请参考 DESIGN ATLAS '+s.id+'｜'+s.title+'。',
+    '做法：'+s.method,
+    '适用场景：'+s.use,
+    '注意：'+s.avoid,
+    '视觉案例（取其构图或排版，不照搬内容）：'+s.example.title+'｜'+s.example.url
+  ].join('\n');
+}
+function renderCard(s,i){
+  const card=el('article',null,'card');
+  const art=el('div',null,'art');
+  art.style.setProperty('--tone',s.colors[0]+'4d');
+  const pic=el('img');
+  pic.alt=s.example.title+'，'+s.example.source;
+  pic.src=s.example.image;
+  pic.decoding='async';
+  pic.loading=i<3?'eager':'lazy';
+  art.append(pic);
+  const info=el('div',null,'info');
+  const meta=el('div',null,'meta');
+  meta.append(el('span',s.id+' · '+s.category));
+  const dots=el('span',null,'dots');
+  dots.setAttribute('aria-hidden','true');
+  for(const color of s.colors){const dot=el('i');dot.style.background=color;dots.append(dot);}
+  meta.append(dots);
+  const actions=el('div',null,'actions');
+  const copy=el('button','复制风格参考','copy');
+  copy.type='button';
+  copy.setAttribute('aria-label','复制风格参考：'+s.title);
+  const source=el('a','查看原作');
+  source.href=s.example.url;
+  source.target='_blank';
+  source.rel='noopener noreferrer';
+  actions.append(copy,source);
+  const fallback=el('div',null,'fallback');
+  fallback.hidden=true;
+  const field=el('textarea');
+  field.id='ref-'+s.id;
+  field.readOnly=true;
+  field.value=handoff(s);
+  const label=el('label','无法自动复制，长按下方文字复制。');
+  label.htmlFor=field.id;
+  const select=el('button','选中全文');
+  select.type='button';
+  const selectText=()=>{field.focus();field.select();field.setSelectionRange(0,field.value.length);};
+  select.addEventListener('click',selectText);
+  fallback.append(label,field,select);
+  copy.addEventListener('click',async()=>{
+    try {
+      await navigator.clipboard.writeText(field.value);
+      fallback.hidden=true;
+      notify('已复制，回到 ChatGPT 粘贴即可');
+    } catch {
+      fallback.hidden=false;
+      selectText();
+    }
+  });
+  info.append(meta,el('h2',s.title),el('p',s.use,'desc'),actions,fallback);
+  card.append(art,info);
+  return card;
+}
+function filter(){
+  const query=byId('search').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const category=byId('category').value;
+  const visible=styles.filter(s=>(!category||s.category===category)&&query.every(word=>[s.id,s.title,s.category,s.method,s.use].join(' ').toLowerCase().includes(word)));
+  byId('count').textContent=visible.length?'共 '+visible.length+' 种风格':'没有匹配的风格，换个关键词试试。';
+  byId('cards').replaceChildren(...visible.map(renderCard));
+}
+byId('search').addEventListener('input',filter);
+byId('category').addEventListener('change',filter);
+filter();
+</script>
+</body>
+</html>

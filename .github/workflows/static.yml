@@ -27,7 +27,7 @@ jobs:
         run: |
           python3 assets/unpack_case_images.py
           mkdir _site
-          sed 's/>PRIVATE WORKSPACE</>BROWSER WORKSPACE</' index.html > _site/index.html
+          python3 public_build.py _site/index.html
           cp -r images _site/images
       - uses: actions/upload-pages-artifact@v3
         with:

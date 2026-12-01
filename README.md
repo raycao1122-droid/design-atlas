@@ -2,6 +2,12 @@
 
 Library 收录视觉风格、版式、字体和案例。Lab 支持输入自己的文案实时试排。Studio 根据图像比例、亮度、留白和标题关键词推荐参考，支持锁定设计元素、生成任务编号和导出 JSON。
 
+## 公开风格参考页
+
+[打开 DESIGN ATLAS 风格参考](https://raycao1122-droid.github.io/design-atlas/#studio)。公开页只用于浏览真实案例与复制风格参考到 ChatGPT，不收集照片、文案或任务。保留原有 Library、Lab、Studio 作为本地及私人部署流程。
+
+公开页由 `python3 public_build.py <输出 HTML>` 生成，图片仍由原有解包脚本提供。解包后可用 `node tests/test_public_picker.cjs` 验证手机宽度、搜索和复制。
+
 ## 本地使用
 
 打开 `index.html`，或运行 `python3 -m http.server 8000 --bind 127.0.0.1`。运行 `python3 assets/unpack_case_images.py`，即可校验并解压 178 张案例研究图，用于离线浏览。字体实验使用 Google Fonts，加载失败时显示系统替代字体。
