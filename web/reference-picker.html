@@ -21,6 +21,7 @@ input,select,button{font:inherit}
 input,select{width:100%;min-width:0;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);padding:12px}
 select{appearance:none;padding-right:30px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='7' viewBox='0 0 11 7'%3E%3Cpath fill='none' stroke='%23172226' stroke-width='1.5' d='M1 1l4.5 4.5L10 1'/%3E%3C/svg%3E") no-repeat right 12px center}
 #count{margin:0 0 14px;color:var(--mute);font-size:14px}
+.case-search{margin-bottom:14px}.case-search summary{cursor:pointer;font-weight:700;padding:10px 0}.case-search .tools{margin-top:9px}.case-method{border-top:1px solid var(--line);padding:8px 0}.case-method summary{font-size:14px;padding:4px 0}.case-method p{margin:5px 0 8px}.case-link{color:var(--accent)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
 .card{min-width:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff}
 .art{display:grid;place-items:center;aspect-ratio:1.65;padding:10px;background:var(--tone,#e2e8e5);overflow:hidden}
@@ -51,12 +52,18 @@ footer{padding:26px 0 34px;color:var(--mute);font-size:14px}
 <section class="hero"><h1>选个风格</h1><p>看案例，选中喜欢的风格，复制到 ChatGPT。照片和文案直接发在聊天里。</p></section>
 <div class="tools"><input id="search" type="search" placeholder="搜风格或场景" aria-label="搜风格或场景"><select id="category" aria-label="按类别筛选"><option value="">全部类别</option></select></div>
 <p id="count" role="status"></p>
+<details class="case-search" id="case-index">
+<summary>按设计元素查案例</summary>
+<div class="tools"><input id="case-query" type="search" aria-label="查案例" placeholder="搜作者、案例或关键词"><select id="case-element" aria-label="设计元素"><option value="">全部设计元素</option></select></div>
+<p id="case-count" role="status"></p><div class="grid" id="case-results"></div>
+</details>
 <div class="grid" id="cards"></div>
 <noscript>风格卡片需要浏览器启用 JavaScript。</noscript>
 </main>
 <footer class="shell">案例用于拆解构图和排版，点击「查看原作」可访问原始来源。</footer>
 <div class="toast" id="toast" role="status" hidden></div>
 <script type="application/json" id="atlas-data">/* ATLAS PUBLIC STYLES */</script>
+<script type="application/json" id="phase2-data">/* ATLAS PUBLIC CASES */</script>
 <script>
 "use strict";
 const styles=JSON.parse(document.getElementById('atlas-data').textContent);
@@ -155,6 +162,72 @@ function filter(){
 byId('search').addEventListener('input',filter);
 byId('category').addEventListener('change',filter);
 filter();
+const researchCases = JSON.parse(byId('phase2-data').textContent);
+const fields = [...new Set(researchCases.flatMap(item => Object.keys(item.elements)))];
+for (const label of fields) {
+  const option = el('option', label);
+  option.value = label;
+  byId('case-element').append(option);
+}
+function renderResearchCase(item, filterElement) {
+  const card = el('article', null, 'card');
+  const info = el('div', null, 'info');
+  info.append(el('span', item.id + ' · ' + item.category, 'meta'), el('h2', item.title),
+    el('p', [item.artist || '作者待核', item.source].join(' · '), 'desc'),
+    el('p', item.tags, 'desc'), el('p', item.analysis, 'desc'));
+  for (const [label, instruction] of Object.entries(item.elements)) {
+    if (filterElement && filterElement !== label) continue;
+    const group = el('details', null, 'case-method');
+    group.open = Boolean(filterElement);
+    const button = el('button', '复制' + label + '指令', 'copy');
+    button.type = 'button';
+    const fallback = el('textarea');
+    fallback.readOnly = true;
+    fallback.hidden = true;
+    fallback.setAttribute('aria-label', label + '指令');
+    fallback.value = ['参考 DESIGN ATLAS ' + item.id + '｜' + item.title,
+      label + '：' + instruction, '案例来源：' + (item.original || item.url)].join('\n');
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(fallback.value);
+        fallback.hidden = true;
+        notify('已复制，回到 ChatGPT 粘贴即可');
+      } catch {
+        fallback.hidden = false;
+        fallback.focus();
+        fallback.select();
+      }
+    });
+    group.append(el('summary', label), el('p', instruction), button, fallback);
+    info.append(group);
+  }
+  const link = el('a', '查看原作与作品图', 'case-link');
+  link.href = item.original || item.url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  info.append(link, el('p', item.rights + ' · ' + item.review, 'desc'));
+  card.append(info);
+  return card;
+}
+function filterResearchCases() {
+  const query = byId('case-query').value.trim().toLowerCase();
+  const field = byId('case-element').value;
+  const found = researchCases.filter(item =>
+    (!field || field in item.elements) &&
+    [item.id, item.title, item.artist, item.category, item.tags, ...Object.values(item.elements)]
+      .join(' ').toLowerCase().includes(query));
+  byId('case-count').textContent = '共 ' + found.length + ' 条研究记录';
+  byId('case-results').replaceChildren(...found.map(item => renderResearchCase(item, field)));
+}
+byId('case-query').addEventListener('input', filterResearchCases);
+byId('case-element').addEventListener('change', filterResearchCases);
+byId('case-index').addEventListener('toggle', () => {
+  if (byId('case-index').open) {
+    byId('case-index').scrollIntoView({block:'start'});
+    filterResearchCases();
+  }
+});
+if (location.hash === '#case-index') byId('case-index').open = true;
 </script>
 </body>
 </html>

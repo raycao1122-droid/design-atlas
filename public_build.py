@@ -30,7 +30,23 @@ def render():
     template = (ROOT/'web/reference-picker.html').read_text()
     if template.count('/* ATLAS PUBLIC STYLES */') != 1:
         raise ValueError('Missing or repeated data slot.')
-    return template.replace('/* ATLAS PUBLIC STYLES */', payload)
+    cases = json.loads((ROOT/'data/phase2-cases.json').read_text())
+    from urllib.parse import urlsplit, parse_qsl
+    def key(raw):
+        parts = urlsplit(raw)
+        query = tuple(sorted((k, v) for k, v in parse_qsl(parts.query) if not k.lower().startswith('utm_')))
+        return parts.hostname.removeprefix('www.'), parts.path.rstrip('/'), query
+    urls = {key(item['url']) for item in case_index.values()}
+    ids = set(case_index)
+    for case in cases:
+        if case['id'] in ids or key(case['url']) in urls or not case['url'].startswith('https://'):
+            raise ValueError('Invalid or duplicate case: ' + case['id'])
+        if not case['elements'] or not case['rights']:
+            raise ValueError('Case is missing elements or rights: ' + case['id'])
+        ids.add(case['id'])
+        urls.add(key(case['url']))
+    case_payload = json.dumps(cases, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+    return template.replace('/* ATLAS PUBLIC STYLES */', payload).replace('/* ATLAS PUBLIC CASES */', case_payload)
 
 if __name__ == '__main__':
     Path(sys.argv[1]).write_text(render())

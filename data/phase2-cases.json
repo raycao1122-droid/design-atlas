@@ -1,0 +1,230 @@
+[
+  {
+    "id": "TBI-0001",
+    "title": "Ligne magazine redesign",
+    "artist": "Principal",
+    "category": "建筑 / 杂志",
+    "tags": "FT Habit；Successor；杂志网格；色彩切换",
+    "analysis": "使用无衬线与板状衬线形成对话，封面刊名保持稳定，不同期用颜色与头条变化。",
+    "transfer": "先固定系列标题位置与边距，再改变每期色彩及主图比例。",
+    "url": "https://the-brandidentity.com/project/principal-opens-design-architecture-magazine-ligne-more-readers",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "用高识别度无衬线排正文，板状衬线给头条与引语。",
+      "标题排版": "固定刊名位置，长短标题共享同一组左右边距。",
+      "构图": "以可变列宽网格适配横图、竖图与引语。",
+      "配色": "给每期设一个主色，正文区使用中性色保持可读。",
+      "图文空间": "满版图片上的标题需落在低纹理区域，保证对比。"
+    },
+    "source": "The Brand Identity"
+  },
+  {
+    "id": "TBI-0002",
+    "title": "Sabato magazine redesign",
+    "artist": "Alex Hunting Studio",
+    "category": "时尚 / 杂志",
+    "tags": "Bembo；网格；多语言；留白",
+    "analysis": "项目重建字体、网格及封面系统，并为不同语言标题准备多个开篇版式。",
+    "transfer": "同一标题保留多种断行布局，按文字长度选择，沿同一网格调整。",
+    "url": "https://the-brandidentity.com/project/alex-hunting-studios-comprehensive-redesign-luxury-magazine-sabato-led-simplicity-space",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "使用经典书刊衬线承载编辑气质，先检查中英字重是否协调。",
+      "标题排版": "长标题准备两种断行，按每种语言分别选用。",
+      "构图": "左页留出宽白边承载小号信息，右页集中一张大图。"
+    },
+    "source": "The Brand Identity",
+    "original": "https://alexhunting.studio/blogs/projects/sabato"
+  },
+  {
+    "id": "TBI-0003",
+    "title": "Gucci La Famiglia campaign",
+    "artist": "Affaire",
+    "category": "时尚 / 电影",
+    "tags": "定制衬线；小刊头；超大名称；图文叠加",
+    "analysis": "片头式小刊头、特大角色名与标记组成层级，文字与人物和服装相交。",
+    "transfer": "将辅助栏目缩成短眉题，主标题作为大字层，再依据主体轮廓决定遮挡。",
+    "url": "https://the-brandidentity.com/project/how-affaire-designed-the-graphic-system-for-guccis-la-famiglia",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "使用有明显粗细对比的衬线排主标题，小眉题用窄体。",
+      "标题排版": "小眉题居上，放大人物名或核心短句，辅助信息压低字号。",
+      "配色": "以灰调背景、暖白字建立基线，让原图主体色成为视觉焦点。",
+      "图文空间": "让大标题与轮廓局部相交，保留字义，避开车标、车牌和关键车身线。"
+    },
+    "source": "The Brand Identity"
+  },
+  {
+    "id": "TBI-0004",
+    "title": "European Review of Books identity",
+    "artist": "Bakken & Bæck",
+    "category": "文化 / 杂志",
+    "tags": "文字层级；插画；报刊参考",
+    "analysis": "设计方将层级分明的排版和插画结合，字体系统借鉴报刊。",
+    "transfer": "用统一网格组织标题和插画，缩略图先检查主标题与主体对比。",
+    "url": "https://the-brandidentity.com/project/bakken-baecks-illustrative-identity-european-review-books-looks-make-statement",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "标题排版": "用主标题、次标题和图注三个清晰字号建立报刊层级。",
+      "构图": "先按网格定插画占位，再安放标题，避免图文争夺同一焦点。"
+    },
+    "source": "The Brand Identity"
+  },
+  {
+    "id": "TBI-0005",
+    "title": "Novembre magazine identity",
+    "artist": "Bureau Borsche",
+    "category": "时尚 / 杂志",
+    "tags": "定制字标；数字与印刷；视觉识别",
+    "analysis": "工作室为杂志重新设计识别和在线平台，用字标连接纸质与数字媒介。",
+    "transfer": "为系列设定稳定刊头，用照片和标题变化区分每期。",
+    "url": "https://the-brandidentity.com/project/bureau-mirko-borsche-rebrands-novembre-expressive-piece-custom-lettering",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "为系列固定一个表达性字标或刊头，跨媒介复用。",
+      "标题排版": "固定刊头与正文安全边距，让每期主图和标题形成变化。"
+    },
+    "source": "The Brand Identity"
+  },
+  {
+    "id": "TBI-0006",
+    "title": "Bauhaus Now magazine",
+    "artist": "Stan Hema",
+    "category": "艺术 / 杂志",
+    "tags": "现代主义；黑白；跨页；版式节奏",
+    "analysis": "杂志以醒目的跨页分隔三个部分，字体随主题变化，保持系列一致。",
+    "transfer": "系列版面保留结构规则，章节切换时通过字重和色块制造节奏。",
+    "url": "https://the-brandidentity.com/project/bauhaus-now-stan-hema",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "标题排版": "让章节扉页的大字承担节奏变化，正文维持固定层级。",
+      "构图": "用一张大面积异质跨页把内容分段，稳定版式贯穿其余页面。",
+      "配色": "正文黑白为主，把高对比变化集中在章节分隔页。"
+    },
+    "source": "The Brand Identity"
+  },
+  {
+    "id": "TBI-0007",
+    "title": "IMAGINE identity",
+    "artist": "Hyperfocus",
+    "category": "音乐 / 品牌",
+    "tags": "混合字体；3D；版式变化；杂志",
+    "analysis": "设计方混合字体风格与效果，并使用童年电视片头所启发的立体图形。",
+    "transfer": "音乐主题可用一处高表现力标题，辅助信息使用一致基线。",
+    "url": "https://the-brandidentity.com/project/type-and-layout-dance-to-their-own-beat-in-hyperfocus-flexing-and-subversive-identity-for-imagine",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "只给核心短词使用表达性字体，其余信息用统一字族。",
+      "标题排版": "试两种字号反差明显的标题组合，保留同一辅助信息基线。",
+      "构图": "为表现性立体图形保留独立主区，避免说明文字堆叠。"
+    },
+    "source": "The Brand Identity"
+  },
+  {
+    "id": "TBI-0008",
+    "title": "Co-Museum identity",
+    "artist": "Sunny Side Up",
+    "category": "艺术 / 展览",
+    "tags": "实验字体；编辑设计；动效",
+    "analysis": "字体作为情绪与肌理，正文使用 Control 字体，数字应用带动效。",
+    "transfer": "把实验性字形用于短词，说明文字保持稳定的中性字体。",
+    "url": "https://the-brandidentity.com/project/how-sunny-side-up-drew-from-david-carsons-editorial-chaos-to-craft-co-museums-dynamic-identity",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "正文用稳定字族，可将实验字形集中用于一两个短词。",
+      "标题排版": "让一个短标题承担最大的字号对比，其余文字按稳定顺序排布。",
+      "图文空间": "把局部字形作为背景肌理，关键信息置于清晰、独立的前景层。"
+    },
+    "source": "The Brand Identity"
+  },
+  {
+    "id": "TGP-0001",
+    "title": "Dina Chaumont",
+    "artist": "Toan Vu-Huu",
+    "category": "字体 / 海报",
+    "tags": "Dina Chaumont；字体样张；丝网印刷",
+    "analysis": "海报展示为 Chaumont 城市识别设计的字体及图示，丝网印刷。",
+    "transfer": "将同一字体和图示应用到海报，选择少量字形作为视觉焦点。",
+    "url": "https://www.typographicposters.com/toan-vu-huu/68c433c1456ed6efbbbe33fe",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "以同一字族演示标题、数字与图示的搭配，先选有辨识度的字形。",
+      "标题排版": "用少量大字展示样张主张，小字号补充字体功能。"
+    },
+    "source": "typo/graphic posters"
+  },
+  {
+    "id": "AG-0001",
+    "title": "Typorama / Philippe Apeloig",
+    "artist": "Philippe Apeloig",
+    "category": "文化 / 展览",
+    "tags": "定制字体；银黑；丝网印刷",
+    "analysis": "档案注明 ABF linéaire 字体和黑色加银色 Pantone。",
+    "url": "https://www.typographicposters.com/apeloig/681b62a2d98213b53ae6a133",
+    "source": "typo/graphic posters",
+    "elements": {
+      "字体": "用同一套定制字形建立识别，保留一致笔画规则。",
+      "配色": "把版面限制为黑和金属银两色，以黑承载信息，银用于重点。"
+    },
+    "rights": "仅索引 · 档案注明版权所有",
+    "review": "来源文字已核；逐图审校待完成"
+  },
+  {
+    "id": "AG-0002",
+    "title": "Celebrating the Poster",
+    "artist": "Philippe Apeloig",
+    "category": "文化 / 展览",
+    "tags": "抽象字体；简约形式；海报",
+    "analysis": "来源说明作品用抽象排字与精简形式承载叙事。",
+    "url": "https://www.typographicposters.com/apeloig/59afc5d31abbcb6f42149ea6",
+    "source": "typo/graphic posters",
+    "elements": {
+      "字体": "将关键字形提炼成简明的形状，保留必要的识别特征。",
+      "标题排版": "限制主标题中形态变量，让字距与断行主导节奏。"
+    },
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成"
+  },
+  {
+    "id": "AG-0003",
+    "title": "Can you Compete in the 80s",
+    "artist": "",
+    "category": "音乐 / 朋克",
+    "tags": "剪贴；手写；黄黑",
+    "analysis": "馆藏描述黄色纸张上以黑墨印刷，含剪贴短句和手写字。",
+    "url": "https://oa.letterformarchive.org/item?workID=lfa_punkflyers_0133",
+    "source": "Letterform Archive",
+    "elements": {
+      "字体": "用手写字和剪贴印刷字形成反差，优先突出一句主张。",
+      "构图": "把四散的剪贴收进一条主要视线，关键信息优先。",
+      "配色": "大面积使用同一底色，黑色统一不同字形和图块。"
+    },
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成"
+  },
+  {
+    "id": "AG-0004",
+    "title": "Public Notice Humans Limited Edition",
+    "artist": "Ulltra K.",
+    "category": "音乐 / 传单",
+    "tags": "黑白；专辑发行；几何",
+    "analysis": "馆藏描述为白纸黑墨的专辑发行传单，文字与几何形状组合。",
+    "url": "https://oa.letterformarchive.org/item?workID=lfa_punkflyers_0110",
+    "source": "Letterform Archive",
+    "elements": {
+      "图文空间": "用少量基础几何形为文字划分区域，文字边缘与几何边缘保持可见间距。",
+      "配色": "用黑白区分版块，保持主标题处对比。"
+    },
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成"
+  }
+]
