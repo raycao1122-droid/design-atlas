@@ -226,5 +226,260 @@
     },
     "rights": "仅索引 · 公开转载许可未核实",
     "review": "来源文字已核；逐图审校待完成"
+  },
+  {
+    "id": "PEN-0001",
+    "title": "Tennis magazine redesign",
+    "artist": "Pentagram；刊名协作 Rami Moghadam；Omnes 改制 Joshua Darden",
+    "category": "体育 / 杂志",
+    "tags": "Omnes；圆角刊名；球场斜线；运动图解",
+    "analysis": "圆润刊名借鉴上世纪七八十年代的字形，比赛画面强调球场斜线，教学版面用剪影和图示聚焦动作。",
+    "transfer": "从照片里找一条真实运动轨迹，标题在稳定边距内与它形成方向对照。",
+    "url": "https://www.pentagram.com/work/tennis",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "用轮廓圆润的无衬线做刊名，小字沿用同家族清晰的中等字重。",
+      "标题排版": "固定刊头边距，副标题挑一个动作词放大，其他词保持常规字重。",
+      "构图": "选带明显透视线的运动照片，沿真实球场线把视线引向主体。",
+      "图文空间": "教学插图的标注只落在保留空间里，用细引线指向具体动作。"
+    },
+    "source": "Pentagram"
+  },
+  {
+    "id": "PEN-0002",
+    "title": "Wien Modern 2016",
+    "artist": "Pentagram",
+    "category": "音乐 / 艺术节",
+    "tags": "等宽几何字；模块化；红色识别；多行字标",
+    "analysis": "定制几何等宽标题字把名称同时变成可堆叠的图形，二到多行的排列可以随媒介版型变化。",
+    "transfer": "先做一行、两行、三行方案，让字距来自同一个模块，把自由度留给换行。",
+    "url": "https://www.pentagram.com/work/wien-modern",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "用等宽展示字体建立节奏，注释使用字腔清楚的正文体。",
+      "标题排版": "把短标题放进单位宽度相同的网格，让换行后上下字身仍能建立对齐。",
+      "构图": "先锁定边距与列宽，再按画幅改变标题的行数与信息占比。",
+      "配色": "选一个高识别度的主红贯穿系列，用中性色承托信息。"
+    },
+    "source": "Pentagram"
+  },
+  {
+    "id": "PEN-0003",
+    "title": "Resonate",
+    "artist": "Pentagram",
+    "category": "音乐 / 数字艺术",
+    "tags": "可变字形；固定网格；模块；丝带",
+    "analysis": "每届用相同的网格和造字逻辑生成新形态，系统曾由元胞形式转为带状字形。",
+    "transfer": "将识别规则写成几个网格约束，每一期只更新模块轮廓或连接方式。",
+    "url": "https://www.pentagram.com/work/resonate/story",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "用同一套骨架宽度和端点规则制作一组展示字，保留规则正文体。",
+      "标题排版": "只在一行主标题使用带状或几何变体，避免每一行产生同等复杂度。",
+      "构图": "先固定一组网格锚点，允许图形在锚点之间变形，使系列间对齐可追踪。"
+    },
+    "source": "Pentagram"
+  },
+  {
+    "id": "PEN-0004",
+    "title": "The Conductor",
+    "artist": "Pentagram",
+    "category": "电影 / 纪录片",
+    "tags": "Ivy Mode；Futura；连字；片头字幕",
+    "analysis": "片名字标在 Ivy Mode 骨架上提炼指挥棒划过的动作，字幕和章节以 Futura 形成层级。",
+    "transfer": "把运动弧线只用到主标题的一个连笔上，保留其余字形的常态。",
+    "url": "https://www.pentagram.com/work/the-conductor",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "高对比展示字体承载片名，几何无衬线负责姓名与注释。",
+      "标题排版": "从题材动作中取一条轨迹，只在一组邻字之间做局部连笔。"
+    },
+    "source": "Pentagram"
+  },
+  {
+    "id": "PEN-0005",
+    "title": "Film Independent",
+    "artist": "Pentagram；定制字体协作 Grilli Type",
+    "category": "电影 / 机构识别",
+    "tags": "窄体；堆叠字标；项目分色；图像条带",
+    "analysis": "定制窄体可以拆分和重排，独立电影活动用统一字形、不同色彩延伸。",
+    "transfer": "一套字形管机构与系列，用固定字块和少量专色区分栏目。",
+    "url": "https://www.pentagram.com/work/film-independent/story",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "为长标题选择笔画清楚的窄体，保持小字号信息的字距舒展。",
+      "标题排版": "按词义切分标题，再在共用的左右边界内交错堆叠。",
+      "配色": "用暖红做母品牌色，子栏目各有明确的蓝、黄或绿。",
+      "图文空间": "将图片安排在独立条带，与标题块错位，保留同一条视觉对齐线。"
+    },
+    "source": "Pentagram"
+  },
+  {
+    "id": "PEN-0006",
+    "title": "Museum of Arts and Design",
+    "artist": "Pentagram",
+    "category": "建筑 / 博物馆",
+    "tags": "圆与方；建筑轮廓；导视；几何字标",
+    "analysis": "字标从建筑保留下来的圆柱及圆方几何取形，藏品形成的重复图案则延伸到动态媒介和图录。",
+    "transfer": "从建筑实物取两种基本形，分别控制识别符号和版面分区。",
+    "url": "https://www.pentagram.com/work/museum-of-arts-and-design",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "构图": "提取照片里一个圆形特征和一个直角边界，让主图与标题分别对应这两种形状。",
+      "图文空间": "将藏品图形限定在可重复区域，导视和说明保留独立、稳定的阅读区。"
+    },
+    "source": "Pentagram"
+  },
+  {
+    "id": "PEN-0007",
+    "title": "Gimme More",
+    "artist": "Pentagram",
+    "category": "科技 / 数字艺术展",
+    "tags": "Tyvek；三角模切；折叠；内发光",
+    "analysis": "展名字形由切开并翻折的三角片构成，材料与灯光把二维字转成实体结构。",
+    "transfer": "需要立体感时，先做可折叠的平面样件，统一切口方向与光源位置。",
+    "url": "https://www.pentagram.com/work/gimme-more",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "用相同三角模件拼出少量展示字和编号，信息文字保持完整。",
+      "标题排版": "先在平面上验证展名可读，再统一控制三角切口的角度及疏密。",
+      "图文空间": "让立体标题靠一侧光线形成层次，在另一侧留独立信息区。"
+    },
+    "source": "Pentagram"
+  },
+  {
+    "id": "TBI-0009",
+    "title": "Libre Film Festival",
+    "artist": "Julia Miceli Pitta",
+    "category": "电影 / 文化节",
+    "tags": "Big Daily；Sempione Grotesk；黑白灰；投影；液态三维",
+    "analysis": "投影光束和潟湖的流动性变为三维图形，黑白灰系让字体层级与形体反差保持清楚。",
+    "transfer": "从场地和媒介分别取一个真实线索，把二者合成一张主图。",
+    "url": "https://the-brandidentity.com/project/julia-miceli-pitta-links-liquid-and-light-for-libre-film-festivals-cinematic-identity-system",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "展示字号用带时代感的衬线风格，活动信息用朴素无衬线。",
+      "配色": "以黑白灰为基底，通过明度差带出投影形状。",
+      "图文空间": "用单独的文字边界承托边缘流动的主图，需要叠字时选择亮度变化最小的区域。"
+    },
+    "source": "The Brand Identity · 设计师采访"
+  },
+  {
+    "id": "TBI-0010",
+    "title": "Embassa’t 2022",
+    "artist": "Pol Solsona Studio",
+    "category": "音乐 / 音乐节",
+    "tags": "Arial；QR；黑白；模件",
+    "analysis": "从二维码的视觉语言发展可变图案与动效，设计师说明部分实际应用的码同时承担票务导流。",
+    "transfer": "让复杂图形与简单正文形成反差，同时实测功能识别区。",
+    "url": "https://the-brandidentity.com/project/pol-solsona-studios-dynamic-identity-for-music-festival-embassat-pushes-the-qr-code-to-its-limit",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "使用 Arial 常规与粗体两个字重，使信息与高密度图案有明显区别。",
+      "构图": "让黑白模块占用主视觉区，把时间地点收在剩余连续空白中。",
+      "配色": "先用纯黑白建立图案反差，输出前按成品尺寸检查最小细节。",
+      "图文空间": "把装饰纹样和可操作扫码区间隔开，功能码保留静区并实机测试。"
+    },
+    "source": "The Brand Identity · 设计师采访"
+  },
+  {
+    "id": "TBI-0011",
+    "title": "Sculpting Harmony",
+    "artist": "Resn；Getty",
+    "category": "建筑 / 数字展览",
+    "tags": "Sharp Grotesk；字宽变化；档案图；交互叙事",
+    "analysis": "数字展的章节标题占满屏幕后会缩至一角，为档案影像和内容留出空间。",
+    "transfer": "做全幅章节卡与角落阅读卡两态，让标题为内容让位时保留同一阅读锚点。",
+    "url": "https://the-brandidentity.com/project/with-type-that-moves-and-dances-resn-designs-the-sculpting-harmony-exhibition-to-dramatic-effect",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "选字宽选择丰富的无衬线，优先用字体原生宽度，逐档检查笔画与字腔。",
+      "标题排版": "章节页让标题触及左右边缘，信息页把同一标题压缩到一角。",
+      "图文空间": "图像进入时同步缩小标题占用范围，保持建筑主体和档案细节可见。"
+    },
+    "source": "The Brand Identity · 设计师采访",
+    "original": "https://gehry.getty.edu/"
+  },
+  {
+    "id": "TBI-0012",
+    "title": "MoMA PS1 Warm Up 2026",
+    "artist": "SMLXL；PS1 Sans 由 Berton Hasebe 设计",
+    "category": "音乐 / 艺术节",
+    "tags": "PS1 Sans；轮廓形变；节奏；动效",
+    "analysis": "身份系统以既有 PS1 Sans 为骨架，只移动轮廓上的部分节点，让每个字母表现不同舞步。",
+    "transfer": "先排清晰的标题，再给单个关键字不同程度的形变，保留基础轮廓。",
+    "url": "https://smlxl.company/project/moma-ps1-warmup2026/",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "选骨架清晰的无衬线，只移动局部轮廓节点，频繁检查内白。",
+      "标题排版": "全篇共享常态字形，海报主标题只让个别字母伸展，其余保留稳定基线。"
+    },
+    "source": "SMLXL · 官方作品页"
+  },
+  {
+    "id": "TBI-0013",
+    "title": "Nuits Sonores 2025",
+    "artist": "DIA Studio；André Burnier；Arty Farty",
+    "category": "音乐 / 电子音乐节",
+    "tags": "MNKY Klaus；粒子；黑白荧绿；节奏驱动",
+    "analysis": "以节奏生成粒子式文字和图形，黑白打底，荧绿延伸到现场服装与光线。",
+    "transfer": "用关键节拍确定粒子疏密，保留可读字芯和固定标识。",
+    "url": "https://dia.tv/project/nuits-sonores/",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "用清楚的无衬线做字芯，把粒子变化放到关键字的边缘。",
+      "标题排版": "突出单个词的散开与重组，日期和地点始终保持稳定位置。",
+      "配色": "黑白保证对比，荧绿作为一个层级的标记，可跨屏幕、印刷与灯光延续。"
+    },
+    "source": "DIA Studio · 官方作品页",
+    "original": "https://nuits-sonores.com/en/visual-identity-2025/"
+  },
+  {
+    "id": "INT-0001",
+    "title": "Highlights at Seoul Museum of Art",
+    "artist": "Studio Fnt",
+    "category": "艺术 / 多语展览",
+    "tags": "韩文；英语；法语；荧光色；局部罩光",
+    "analysis": "沿着字形的横笔施加类似荧光笔的强调，将三种语言组织为同一视觉系统。",
+    "transfer": "选一个各文字系统都适用的笔画规则，用同一条规则处理所有语种标题。",
+    "url": "https://www.itsnicethat.com/articles/studio-fnt-highlights-graphic-design-050917",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "字体": "分别检查韩文与拉丁字体的视重，并用同方向的笔画强调建立共性。",
+      "标题排版": "用一致的边距和高亮厚度处理多语标题，层级通过字号和留白区分。",
+      "配色": "选择荧光高亮色为信息标记，印刷可试局部罩光，屏上以明度差保持可读。"
+    },
+    "source": "It’s Nice That · 工作室采访"
+  },
+  {
+    "id": "INT-0002",
+    "title": "Achille Castiglioni and Brothers exhibition catalogue",
+    "artist": "Everyday Practice；Joonho Kwon；Riwon Kim",
+    "category": "艺术 / 展览图录",
+    "tags": "章节分色；绘图；目录系统；产品设计",
+    "analysis": "展览主视觉贯穿图录，配色与绘图则随设计师生平和作品章节改变。",
+    "transfer": "将跨章识别交给同一主视觉系统，把章节差异交给色彩和插图。",
+    "url": "https://everyday-practice.com/achille-castiglioni-and-brothers-master-of-italian-design-catalogue/",
+    "rights": "仅索引 · 公开转载许可未核实",
+    "review": "来源文字已核；逐图审校待完成",
+    "elements": {
+      "配色": "给每个章节指定一个主色，正文保持一致的中性色和文字对比。",
+      "构图": "固定开篇模板和内文网格，让各章绘图在同一个主图区域替换。",
+      "图文空间": "用同一位置放章节信息，图解占独立空间并保留相邻的对应说明。"
+    },
+    "source": "Everyday Practice · 官方作品页"
   }
 ]
